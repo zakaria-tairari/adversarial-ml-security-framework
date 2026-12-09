@@ -1,4 +1,4 @@
 .vscode/
 docs/
 data/
-models/
+models/results/evasion_attacks/adversarial/
