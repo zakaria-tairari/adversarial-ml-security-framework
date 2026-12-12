@@ -1,0 +1,35 @@
+{
+  "model": "SVM (VarianceThreshold + LinearSVC)",
+  "defense": "adversarial training (PGD adversarial malware added to the training set, retrained each round)",
+  "art_version": "1.20.1",
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "eps_list": [
+    0.03,
+    0.05,
+    0.1
+  ],
+  "norm": "linf",
+  "n_rounds": 3,
+  "adv_fraction": 0.5,
+  "pgd_max_iter": 40,
+  "pgd_eps_step": "eps / 10",
+  "surrogate_queries": 10000,
+  "hsj": {
+    "run": true,
+    "samples": 100,
+    "max_iter": 20,
+    "max_eval": 1000
+  },
+  "baseline_clean_recall_pct": 99.2146,
+  "defended_clean_recall_pct": 98.9877,
+  "defended_model": "models/svm/adversarial_training/svm_adversarial_training.joblib",
+  "mitre_atlas": {
+    "mitigation": [
+      "AML.M0003"
+    ],
+    "countered_technique": [
+      "AML.T0015"
+    ]
+  }
+}
