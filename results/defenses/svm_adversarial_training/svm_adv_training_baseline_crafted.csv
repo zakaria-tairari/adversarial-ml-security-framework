@@ -1,7 +1,0 @@
-Model,Attack,Epsilon,Samples,Successful Evasions,Attack Success Rate (%),Recall Under Attack (%)
-Defended (baseline-crafted),White-box FGSM,0.03,11332,149,1.3148605718319801,
-Defended (baseline-crafted),White-box FGSM,0.05,11332,1240,10.942463819272856,
-Defended (baseline-crafted),White-box FGSM,0.1,11332,4718,41.634309918813976,
-Defended (baseline-crafted),White-box PGD,0.03,11332,149,1.3148605718319801,
-Defended (baseline-crafted),White-box PGD,0.05,11332,1240,10.942463819272856,
-Defended (baseline-crafted),White-box PGD,0.1,11332,4718,41.634309918813976,
