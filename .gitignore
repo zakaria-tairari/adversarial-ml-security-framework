@@ -1,4 +1,6 @@
 .vscode/
 docs/
 data/
-models/
+models/results/evasion_attacks/adversarial/
+results/evasion_attacks/
+models/svm/poisoning/
