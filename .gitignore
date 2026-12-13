@@ -5,5 +5,3 @@ models/
 __pycache__/
 *.py[cod]
 *.egg-info/
-models/results/evasion_attacks/adversarial/
-results/evasion_attacks/
