@@ -1,7 +1,7 @@
 .vscode/
 docs/
 data/
-models/results/evasion_attacks/adversarial/
-results/evasion_attacks/
-results/defences
-models/svm/poisoning/
+models/
+__pycache__/
+*.py[cod]
+*.egg-info/
